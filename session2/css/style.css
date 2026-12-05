@@ -1,14 +1,14 @@
 :root {
   --bg: #eef2f7;
   --surface: #ffffff;
-  --topbar-bg: #1e3a5f;
+  --topbar-bg: #1e3;
   --text: #152238;
-  --muted: #5b6b82;
+  --muted: #5b6;
   --border: #dce4ee;
   --card-blue: #dbeafe;
   --card-green: #dcfce7;
   --card-amber: #fef3c7;
-  --card-purple: #ede9fe;
+  --card-purple: #ede;
   --radius: 14px;
 }
 
