@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="Mountain lake landscape banner">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="145" fill="url(#sky)"/>
+  <circle cx="490" cy="48" r="24" fill="#fef08a" opacity="0.9"/>
+  <polygon points="0,145 110,55 230,145" fill="#475569"/>
+  <polygon points="150,145 300,35 450,145" fill="#334155"/>
+  <polygon points="340,145 480,60 600,145" fill="#1e293b"/>
+  <polygon points="300,35 270,65 300,56 330,65" fill="#f8fafc"/>
+  <rect y="145" width="600" height="75" fill="url(#water)"/>
+  <rect x="0" y="138" width="600" height="12" fill="#15803d"/>
+</svg>

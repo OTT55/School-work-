@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session 1 — My Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="back-link" href="../index.html">&larr; All Sessions</a>
+
+  <main class="card" id="profileCard">
+    
+    <div class="card-banner">
+      <img src="images/cover.svg" alt="Profile cover landscape" class="cover-img">
+      <img src="images/avatar.svg" alt="Profile avatar" class="avatar-img">
+    </div>
+
+    <div class="card-body">
+      <h1 id="profileName">Alex Johnson</h1>
+      <p class="role" id="profileRole">Web Developer</p>
+      <p id="bio">I am a Level 200 student. Passionate about web technologies and creative design. Always learning!</p>
+
+      
+      <div class="skills" id="skillTags" aria-label="Skills"></div>
+
+      
+      <div class="actions">
+        <button id="moreBtn" class="btn btn-primary" type="button">Show more</button>
+        <button id="bgBtn" class="btn btn-secondary" type="button">Change card theme</button>
+        <button id="resetBtn" class="btn btn-ghost" type="button">Reset clicks</button>
+      </div>
+
+      
+      <p id="extra" class="extra-box" hidden>
+        I enjoy building web applications, experimenting with CSS variables, and turning static pages into interactive tools with JavaScript.
+      </p>
+
+      
+      <div class="counter-bar">
+        <span>Button clicks:</span>
+        <strong id="count">0</strong>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
