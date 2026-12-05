@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session 2 — Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="dashboard" id="dashboard">
+    <div class="top-greeting">
+      <a class="back-link" href="../index.html">&larr; All Sessions</a>
+      <p class="greeting-text"><strong id="greetingTitle">Good morning, Alex</strong> | Student Dashboard</p>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menuBtn" class="icon-btn" type="button" aria-expanded="true" aria-controls="menu">
+          &#9776; Menu
+        </button>
+        <h1>Dashboard</h1>
+      </div>
+
+      
+      <nav id="menu" class="nav-links" aria-label="Main navigation">
+        <a href="#overview" class="active">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#account">My Account</a>
+      </nav>
+
+      <button id="themeBtn" class="theme-btn" type="button">Switch to Dark Mode</button>
+    </header>
+
+    
+    <section class="cards" id="overview" aria-label="Summary metrics">
+      <article class="card card-blue">
+        <span class="card-label">Courses</span>
+        <strong class="card-value" id="courseCount">06</strong>
+      </article>
+      <article class="card card-green">
+        <span class="card-label">Assignments</span>
+        <strong class="card-value">12</strong>
+      </article>
+      <article class="card card-amber">
+        <span class="card-label">Messages</span>
+        <strong class="card-value">03</strong>
+      </article>
+      <article class="card card-purple">
+        <span class="card-label">Attendance</span>
+        <strong class="card-value">94%</strong>
+      </article>
+    </section>
+
+    <section class="activity-panel" aria-label="Recent activity">
+      <h2>Recent activity</h2>
+      <ul>
+        <li>Web Design practical &mdash; <span>In progress</span></li>
+        <li>Database assignment &mdash; <span>Submitted</span></li>
+        <li>JavaScript exercise &mdash; <span>Due Friday</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
